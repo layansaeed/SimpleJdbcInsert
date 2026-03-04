@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--  When we add a new table, we just add a new <entity> section to this file - no Java coding required!-->
+<!--  <entity> Represents one database table has Attributes inside tage<> -->
+<!--  <field> Represents one column in the table has Attributes inside tage<> -->
+<!--  <data> Represents Sample data or initial values, Contains <value> elements with actual data & has Attributes-->
+
+    <entities>
+
+
+    <entity name="DisabilityAssessment" id="disabilityAssessment1"
+                table="HRSD_DISABILITY_ASSESSMENT_INT" schema="dbo"
+            endpoint="/disability" insertOnStartup="true">
+
+            <fields>
+                <field name="id" column="row_id" type="Long"
+                       primaryKey="true" generatedValue="true"
+                       generationStrategy="IDENTITY" nullable="false"/>
+
+                <field name="nationalId" column="national_id" type="String"
+                       primaryKey="false" nullable="true"/>
+
+                <field name="firstName" column="first_name" type="String"
+                       primaryKey="false" nullable="true"/>
+
+                <field name="dob" column="dob" type="String"
+                       primaryKey="false" nullable="true"/>
+
+                <field name="cityCode" column="city_code" type="String"
+                       primaryKey="false" nullable="true"/>
+
+                <field name="mobileNumber" column="mobile" type="String"
+                       primaryKey="false" nullable="true"/>
+
+                <field name="disabilityId" column="disability_id" type="String"
+                       primaryKey="false" nullable="true"/>
+
+                <field name="disabilityType" column="disability_type" type="String"
+                       primaryKey="false" nullable="true"/>
+
+                <field name="category" column="category" type="String"
+                       primaryKey="false" nullable="true"/>
+
+
+                <field name="iq" column="iq" type="String"
+                       primaryKey="false" nullable="true"/>
+
+                <field name="disabilityDate" column="disability_date" type="String"
+                       primaryKey="false" nullable="true"/>
+
+                <field name="expiredDate" column="expired_date" type="String"
+                       primaryKey="false" nullable="true"/>
+
+                <field name="disabilityDescriptionBeneficiary" column="dis_desc_benf" type="String"
+                       primaryKey="false" nullable="true"/>
+
+                <field name="failure" column="failure" type="Boolean"
+                       primaryKey="false" nullable="false" defaultValue="false"/>
+
+                <field name="message" column="MESSAGE" type="String"
+                       primaryKey="false" nullable="true"/>
+            </fields>
+
+            <data>
+                <value field="nationalId">1234567890</value>
+                <value field="firstName">Ahmed Ali</value>
+                <value field="dob">1990-05-15</value>
+                <value field="cityCode">RUH</value>
+                <value field="mobileNumber">0501234567</value>
+                <value field="disabilityId">DIS001</value>
+                <value field="disabilityType">Physical</value>
+                <value field="category">Mobility</value>
+                <value field="iq">95</value>
+                <value field="disabilityDate">2020-01-15</value>
+                <value field="expiredDate">2025-01-15</value>
+                <value field="disabilityDescriptionBeneficiary">Lower limb disability</value>
+                <value field="failure">false</value>
+                <value field="message">Assessment completed successfully</value>
+            </data>
+
+        </entity>
+
+
+    </entities>
+
+
+
